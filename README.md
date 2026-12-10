@@ -3,13 +3,6 @@
 ## A man who likes to learn new things and adventure. 
 
 ## Tech Stack
-## Tech Stack
-
-<p>
-## Tech Stack
-
-<p>
-## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Google_Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud">
@@ -24,11 +17,6 @@
   <img src="https://img.shields.io/badge/Roblox-%23000000.svg?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox">
   <img src="https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
 </p>
-<hr>
-</p>
-<hr>
-</p>
-<hr>
 
 ## Creative Tech Stack !
 ![Group 120](https://user-images.githubusercontent.com/103131773/201257560-1f7d91a9-39b2-4bfd-975f-e7431226c2e3.png)
