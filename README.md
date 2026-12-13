@@ -2,9 +2,7 @@
 My Name is Izza Auliyai Rabby
 <h1>
 
-<h3 align="center">
-A man who likes to learn new things and adventure. 
-<h3>
+### A man who likes to learn new things and adventure. 
   
 ## Tech Stack
 
